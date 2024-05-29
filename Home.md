@@ -1,5 +1,3 @@
-# Parcelize
-
 ## Overview
 Parcelize is an open-source module designed for easy integration with the Parcel API (v1). This library allows you to access and manage various parcel-related data efficiently within your Roblox games.
 
