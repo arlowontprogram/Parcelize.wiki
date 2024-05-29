@@ -10,3 +10,6 @@ Parcelize is an open-source module designed for easy integration with the Parcel
 - Simple token setup and initialization.
 
 _\<note>Parcelize and ParcelAPI are known as the same thing!\</note>_
+
+## Getting Started
+Read the [initialisation page](https://github.com/arlowontprogram/Parcelize/wiki/Initialisation) to start using Parcelize!
