@@ -1,5 +1,3 @@
-# Collecting Hub Information with Parcelize
-
 From this part on, it is assumed that you have your Parcelize module setup. If you do not, please read [this page!](https://github.com/arlowontprogram/Parcelize/wiki/Initialisation)
 
 ## Collecting Hub Information
