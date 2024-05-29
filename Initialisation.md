@@ -1,5 +1,3 @@
-# ParcelAPI Initialisation Guide
-
 ## Installation
 To use the ParcelAPI module in your Roblox game, follow these steps:
 
