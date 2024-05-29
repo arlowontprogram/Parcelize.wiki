@@ -29,7 +29,7 @@ local ForceDebugging = true -- Set to true to enable debugging mode, if needed
 
 3. Create a new `ParcelInstance` object
 ```lua
-local ParcelInstance = ParcelAPI.new(AuthToken, ForceDebugging)
+local ParcelInstance = ParcelAPI(AuthToken, ForceDebugging)
 ```
 
 You're now ready to use the `ParcelInstance` to access ParcelAPI methods and data.
@@ -39,5 +39,5 @@ local ParcelAPI = require(<path>)
 local AuthToken = "eyJhbGciOiJIUzI1N..."
 local ForceDebugging = true
 
-local ParcelInstance = ParcelAPI.new(AuthToken, ForceDebugging)
+local ParcelInstance = ParcelAPI(AuthToken, ForceDebugging)
 ```
